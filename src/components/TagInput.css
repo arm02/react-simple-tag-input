@@ -1,0 +1,55 @@
+.tag-input-container {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #ccc;
+  background: #fafafa;
+  font-family: sans-serif;
+  width: 400px;
+  gap: 8px;
+  background-color: transparent;
+  padding-bottom: 4px;
+  flex-wrap: wrap;
+}
+
+.tag-list {
+  display: flex;
+  max-width: 400px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag-item {
+  display: flex;
+  align-items: center;
+  background-color: #0078ff;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 16px;
+  font-size: 14px;
+  transition: background 0.2s ease;
+}
+
+.tag-item:hover {
+  background-color: #005ecb;
+}
+
+.remove-btn {
+  background: transparent;
+  border: none;
+  color: white;
+  margin-left: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: opacity 0.2s;
+}
+
+.remove-btn:hover {
+  opacity: 0.7;
+}
+
+.tag-input {
+  padding: 8px 0px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
